@@ -1,12 +1,12 @@
 {
   "name": "salon-ecran",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "builds": [
     {
       "chipFamily": "ESP32",
       "ota": {
-        "path": "firmware-1.0.2.ota.bin",
-        "md5": "615a6a89cfe4c10a3187eed49e24e88e"
+        "path": "firmware-1.0.3.ota.bin",
+        "md5": "27ab5c0d994f894cefb706771338eef3"
       }
     }
   ]

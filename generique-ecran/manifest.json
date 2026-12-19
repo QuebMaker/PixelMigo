@@ -1,12 +1,12 @@
 {
   "name": "generique-ecran",
-  "version": "1.0.35",
+  "version": "1.0.36",
   "builds": [
     {
       "chipFamily": "ESP32",
       "ota": {
-        "path": "firmware-1.0.35.ota.bin",
-        "md5": "dcaa6ca229d26df6268ca95497d66e73"
+        "path": "firmware-1.0.36.ota.bin",
+        "md5": "5f2abf4a9d6706c262ad0b36c21b512e"
       }
     }
   ]
